@@ -1,16 +1,27 @@
-## Hi there 👋
+# Zoey Coleman
 
-<!--
-**zoeycoleman129/zoeycoleman129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications end to end — from UI and API design to databases, testing, and deployment.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend**
+React · Next.js · TypeScript · Tailwind CSS
+
+**Backend**
+Node.js · Express · REST · Zod
+
+**Data & Infra**
+SQLite · Redis · Docker · Nginx
+
+## Currently
+
+- Improving CI pipelines and test coverage
+- Reading through database internals papers
+
+## Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zoeycoleman129&show_icons=true&hide_title=true)
+
+---
+
+*Always happy to talk about backend architecture and tooling.*
